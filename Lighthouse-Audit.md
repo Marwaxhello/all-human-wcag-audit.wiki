@@ -1,4 +1,4 @@
-# Lighthous audit✅
+# Lighthouse audit✅
 
 <img width="1000" alt="Screenshot 2022-11-02 at 11 21 37" src="https://user-images.githubusercontent.com/112861555/199465278-6125eb3b-6133-4a7f-8d6a-9950b0b0bfc0.png">
 
