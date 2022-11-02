@@ -1,6 +1,8 @@
-# Lighthouse audit✅
+# Lighthouse audit
 
 <img width="1000" alt="Screenshot 2022-11-02 at 11 21 37" src="https://user-images.githubusercontent.com/112861555/199465278-6125eb3b-6133-4a7f-8d6a-9950b0b0bfc0.png">
+
+Bij het testen van accesibility heb ik de website Vini Mini gekozen en getest. Vini Mini had een accessibility score van 89%. Ik vind dat een behoorlijk goede score. Er zijn wat aandacht (problemen) punten, wat nog verbeterd kan (moet) worden, zodat de website nog beter toegankelijker is voor iedereen en dat het wat duidelijker is voor idereen.
 
 <img width="600" alt="Screenshot 2022-11-02 at 11 14 27" src="https://user-images.githubusercontent.com/112861555/199465414-217e8c49-a51f-432e-a2c7-ef57dd71c61b.png">
 
@@ -8,7 +10,7 @@
 
 
 ## Problemen & Oplossingen 
-### Namen en Etiketten
+### Namen en Etiketten🏷️
 
 ### Image elements do not have [alt] attributes
 
@@ -22,6 +24,9 @@ De tweede probleem heeft hetzelfde probleem als de eerste. Deze keer zijn het ge
 
 <img width="600" alt="Screenshot 2022-11-02 at 11 40 26" src="https://user-images.githubusercontent.com/112861555/199469156-07daf791-09d3-491e-913c-8ecf5615c0a6.png">
 
+### Contrast🍭
+### Background and foreground colors do not have a sufficient contrast ratio.
 
+De teksten op de website hebben een lage contrast, het is moeilijk leesbaar en ook is dit moeilijk te zien voor mensen die slechtziend en kleurenblind zijn. Ik zou een andere kleur als achtergrond kleur kiezen of de text wat dikker met een witte of zwarte kleur.
 
-Background and foreground colors do not have a sufficient contrast ratio.
+<img width="600" alt="Screenshot 2022-11-02 at 11 53 51" src="https://user-images.githubusercontent.com/112861555/199471916-12a055f4-0bde-4459-ada5-431af8834cb9.png">
