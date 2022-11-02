@@ -1,3 +1,3 @@
-Welcome to the all-human-wcag-audit wiki!
+### Welcome to the all-human-wcag-audit wiki!
 
-Gekozen website: https://vinimini.nl/
+### Gekozen website: https://vinimini.nl/
