@@ -1,0 +1,27 @@
+# Lighthous audit✅
+
+<img width="1000" alt="Screenshot 2022-11-02 at 11 21 37" src="https://user-images.githubusercontent.com/112861555/199465278-6125eb3b-6133-4a7f-8d6a-9950b0b0bfc0.png">
+
+<img width="600" alt="Screenshot 2022-11-02 at 11 14 27" src="https://user-images.githubusercontent.com/112861555/199465414-217e8c49-a51f-432e-a2c7-ef57dd71c61b.png">
+
+<img width="600" alt="Screenshot 2022-11-02 at 11 14 39" src="https://user-images.githubusercontent.com/112861555/199465488-5bb79fa8-1d2e-482f-9485-9be7a0e55866.png">
+
+
+## Problemen & Oplossingen 
+### Namen en Etiketten
+
+### Image elements do not have [alt] attributes
+
+Vini mini habben bij bepaalde afbeeldingen geen alt tekst. Het is belangrijk dat een afbeelding altijd een alt tekst heeft. Deze tekst helpt schermleeshulpmiddelen om afbeeldingen te beschrijven aan slechtziende lezers en stelt search engines in staat om een website beter te crawlen en te rangschikken.
+
+<img width="600" alt="Screenshot 2022-11-02 at 11 41 17" src="https://user-images.githubusercontent.com/112861555/199469315-0baa3adf-4e38-4e3a-86a0-64a48a58c576.png">
+
+### Links do not have a discernible name
+
+De tweede probleem heeft hetzelfde probleem als de eerste. Deze keer zijn het geen afbeeldingen maar iconen. De iconen (links) bevatten geen goede naam (tekst). Ik had aangeven bij het eerste probleem, dat mensen die een screenreader gebruiken, het belangrijk is dat een afbeelding of een icon een naam (tekst) bevat. Want wanneer er geen tekst (goede naam) wordt geven aan een alt of link dan leest de hele screenreader de url of link. Dat is niet fijn om aan te horen en je weet niet wat voor afbeelding of icon het is.
+
+<img width="600" alt="Screenshot 2022-11-02 at 11 40 26" src="https://user-images.githubusercontent.com/112861555/199469156-07daf791-09d3-491e-913c-8ecf5615c0a6.png">
+
+
+
+Background and foreground colors do not have a sufficient contrast ratio.
