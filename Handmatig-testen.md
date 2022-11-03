@@ -71,4 +71,7 @@ De Screenreader test verliep redelijk goed buiten de al genoemde punten van de k
 
 De headings op de pagina zijn goed gebruikt in een logische volgorde. De HTML is opgebouwt uit een rotzooi van divs in elkaar met geen duidelijke landmarks om door de pagina te springen. Er is schaars gebruik gemaakt van de aria-roles om functies een label te geven. Dit kan zijn omdat deze role in de js is beschreven of in 1 van de verschillende div's maar dit was niet duidelijk terug te vinden.
 
+### Interactive elements test:
+Omdat Nu.nl een voorpagina van een nieuws site is, is de meeste content op deze pagina een link. Dit wordt duidelijk weergeven op desktop met een underline voor de tekst als je hier overheen hovert. Dit wordt bij foto's aangepakt door de cursor te veranderen om aan te geven dat het een klikbaar element is. Hier bestaan wel wat uitzonderingen voor, vooral de footer waar er wel gebruik gemaakt wordt van tekst links maar deze krijgen geen outline als je hier overheen hovert. Dit neemt ook plaats bij de inloggen knop waar wederom gebruik wordt gemaakt van een tekst link maar er geen outline is bij een hover. Helaas is er op bijv. mobiel geen duidelijke manier om links te onderscheiden. Dit is over het algemeen geen probleem omdat er een bepaalde verwachting bestaat als je een nieuws site bezoekt.
+
 
