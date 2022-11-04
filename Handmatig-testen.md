@@ -65,13 +65,24 @@ De website maakt gebruik van list.
 
 ### Screenreader test:
 
-De Screenreader test verliep redelijk goed buiten de al genoemde punten van de keyboard test. Hier was het grootste probleem vooral het verstopte kopjes maar dit werd best slim opgelost door de screen reader. Ook al is de focus niet te weergeven, las de screenreader dit voor als: list with x children, list item x en list item intern x. Dit zorgde ervoor dat met alleen geluid de opzet van het menu duidelijk werd en navigatie mogelijk was. Het was vooral duidelijk dat bepaalde images geen goede alt tag hadden aangezien deze werden voorgelezen als een volledige link in plaats van een duidelijke titel. Verder was het wel goed hoe alle content op de pagina te weergeven was met de screen reader in een duidelijke volgorde buiten de bovengenoemde problemen.
+De Screenreader test verliep redelijk goed buiten de al genoemde punten van de keyboard test. Hier was het grootste probleem vooral het verstopte kopjes maar dit werd best slim opgelost door de screen reader. Ook al is de focus niet te weergeven, las de screenreader dit goed. Dit zorgde ervoor dat met alleen geluid de opzet van het menu duidelijk werd en navigatie mogelijk was. Het was vooral duidelijk dat bepaalde images geen goede alt tag hadden aangezien deze werden voorgelezen als een volledige link in plaats van een duidelijke titel. Verder was er nog een probleeem, Wanneer ik voorbij mijn menu kon ik niet meer zien waar ik was maar de screanreader bleef doorpraten en dat was wel duidelijk (region trapped). Ook was dit tijdelijk na een paar keer kliken ging het weer verder op volgorde.
+
+<img width="1000" alt="Screenshot 2022-11-04 at 13 43 32" src="https://user-images.githubusercontent.com/112861555/199975488-f8123413-577f-4f01-b8ce-ee9e6190f97a.png">
+
+
 
 ### Headings en landmarks test:
 
-De headings op de pagina zijn goed gebruikt in een logische volgorde. De HTML is opgebouwt uit een rotzooi van divs in elkaar met geen duidelijke landmarks om door de pagina te springen. Er is schaars gebruik gemaakt van de aria-roles om functies een label te geven. Dit kan zijn omdat deze role in de js is beschreven of in 1 van de verschillende div's maar dit was niet duidelijk terug te vinden.
+De headings op de pagina zijn goed gebruikt in een logische volgorde. De HTML is opgebouwt uit een rotzooi van divs in elkaar met geen duidelijke landmarks om door de pagina te springen.
 
 ### Interactive elements test:
-Omdat Nu.nl een voorpagina van een nieuws site is, is de meeste content op deze pagina een link. Dit wordt duidelijk weergeven op desktop met een underline voor de tekst als je hier overheen hovert. Dit wordt bij foto's aangepakt door de cursor te veranderen om aan te geven dat het een klikbaar element is. Hier bestaan wel wat uitzonderingen voor, vooral de footer waar er wel gebruik gemaakt wordt van tekst links maar deze krijgen geen outline als je hier overheen hovert. Dit neemt ook plaats bij de inloggen knop waar wederom gebruik wordt gemaakt van een tekst link maar er geen outline is bij een hover. Helaas is er op bijv. mobiel geen duidelijke manier om links te onderscheiden. Dit is over het algemeen geen probleem omdat er een bepaalde verwachting bestaat als je een nieuws site bezoekt.
+
+Ik heb de test van Vini Mini getest of de focus werkte en het werkte. De bedoeling is als je op een schrijfveld komt, dat het aantoonbaar is dat je op het schrijfveld bent en dat je daar kan typen. Het test is goed te besturen met je toetsenboord, komt langs bij elke schrijfveld. Ook kon ik terug gaan naar de vorige. Verder heb ik andere knopjes getest en het ging ook helemaal goed.
+
+<img width="600" alt="Screenshot 2022-11-04 at 13 32 27" src="https://user-images.githubusercontent.com/112861555/199973809-aca0c8ef-4826-4f14-bb1f-ccff7c27688c.png">
+
+<img width="650" alt="Screenshot 2022-11-04 at 13 30 17" src="https://user-images.githubusercontent.com/112861555/199973853-8cb9c4a4-2804-4926-b26f-94c21bbac5ba.png">
+
+De website heeft een goede en logische volgorde betreft de inhoud van de website. De links en buttons hebben de juiste benaming (ze missen aleen de alt). De verdelingen tussen tekst, links en buttons zijn goed. Je kunt goed zien welke link en button bij welke onderdeel hoort.
 
 
